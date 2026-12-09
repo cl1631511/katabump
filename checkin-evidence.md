@@ -21,7 +21,7 @@ PT 每日签到（attendance.php）
 🖱️ [CDP] 原生点击 Turnstile 复选框 (552,348)
 ✅ 拿到 Turnstile token（第 1 次尝试后）
 📨 提交签到表单: clicked
-🧾 mua 措辞线索: 成功/已签到/获得/连续/魔力/签到（正文 1013 字）
+🧾 mua 措辞线索: 成功/已签到/获得/连续/魔力/签到（正文 1016 字）
 ℹ️  mua 签到状态: pass | 命中措辞「签到成功」
 ✅ 🍥 mua.xloli.cc 签到成功
 <长串已打码>
@@ -42,5 +42,5 @@ PT 每日签到（attendance.php）
 #########################
 📩 Bark 推送已送达
 
-- commit f28a563 | run 47996059613 attempt 1 | schedule
-- 结束(UTC) 2026-12-08 05:41:38
+- commit 807521e | run 48214001118 attempt 1 | schedule
+- 结束(UTC) 2026-12-09 02:35:24
